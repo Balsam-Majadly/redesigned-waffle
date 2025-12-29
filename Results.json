@@ -1,0 +1,128 @@
+[
+  {
+    "id": "SMK-001",
+    "status": "Pass",
+    "error": null,
+    "screenshot": null,
+    "console_log": "evidence\\SMK-001\\console.log",
+    "network_log": "evidence\\SMK-001\\network.json",
+    "duration": 19.717
+  },
+  {
+    "id": "NAV-001",
+    "status": "Pass",
+    "error": null,
+    "screenshot": null,
+    "console_log": "evidence\\NAV-001\\console.log",
+    "network_log": "evidence\\NAV-001\\network.json",
+    "duration": 17.063
+  },
+  {
+    "id": "NAV-002",
+    "status": "Fail",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\CaptainFixProject-BRIGHTWAY\\CaptainFixProject-BRIGHTWAY\\executor.py\", line 387, in run_test_file\n    exec(code, exec_globals)\n  File \"<string>\", line 33, in <module>\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\.venv\\Lib\\site-packages\\selenium\\webdriver\\support\\wait.py\", line 138, in until\n    raise TimeoutException(message, screen, stacktrace)\nselenium.common.exceptions.TimeoutException: Message: \nStacktrace:\n\tGetHandleVerifier [0x0x9efea3+66515]\n\tGetHandleVerifier [0x0x9efee4+66580]\n\t(No symbol) [0x0x7ddc48]\n\t(No symbol) [0x0x828704]\n\t(No symbol) [0x0x828aab]\n\t(No symbol) [0x0x86f482]\n\t(No symbol) [0x0x84b214]\n\t(No symbol) [0x0x86cba7]\n\t(No symbol) [0x0x84afc6]\n\t(No symbol) [0x0x81c2ca]\n\t(No symbol) [0x0x81d154]\n\tGetHandleVerifier [0x0xc473d3+2521347]\n\tGetHandleVerifier [0x0xc42353+2500739]\n\tGetHandleVerifier [0x0xa17cf4+229924]\n\tGetHandleVerifier [0x0xa08258+165768]\n\tGetHandleVerifier [0x0xa0ed0d+193085]\n\tGetHandleVerifier [0x0x9f81b8+100072]\n\tGetHandleVerifier [0x0x9f8350+100480]\n\tGetHandleVerifier [0x0x9e260a+11066]\n\tBaseThreadInitThunk [0x0x774ffcc9+25]\n\tRtlGetAppContainerNamedObjectPath [0x0x77d282ae+286]\n\tRtlGetAppContainerNamedObjectPath [0x0x77d2827e+238]\n\n",
+    "screenshot": "evidence\\NAV-002\\NAV-002.png",
+    "console_log": "evidence\\NAV-002\\console.log",
+    "network_log": "evidence\\NAV-002\\network.json",
+    "duration": 38.002
+  },
+  {
+    "id": "FRM-001",
+    "status": "Pass",
+    "error": null,
+    "screenshot": null,
+    "console_log": "evidence\\FRM-001\\console.log",
+    "network_log": "evidence\\FRM-001\\network.json",
+    "duration": 10.868
+  },
+  {
+    "id": "FRM-002",
+    "status": "Fail",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\CaptainFixProject-BRIGHTWAY\\CaptainFixProject-BRIGHTWAY\\executor.py\", line 387, in run_test_file\n    exec(code, exec_globals)\n  File \"<string>\", line 44\n    logging.info(\"=\" * 50)======================\")\n                                                ^\nSyntaxError: unterminated string literal (detected at line 44)\n",
+    "screenshot": "evidence\\FRM-002\\FRM-002.png",
+    "console_log": "evidence\\FRM-002\\console.log",
+    "network_log": "evidence\\FRM-002\\network.json",
+    "duration": 16.12
+  },
+  {
+    "id": "FRM-003",
+    "status": "Pass",
+    "error": null,
+    "screenshot": null,
+    "console_log": "evidence\\FRM-003\\console.log",
+    "network_log": "evidence\\FRM-003\\network.json",
+    "duration": 9.941
+  },
+  {
+    "id": "FUNC-001",
+    "status": "Fail",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\CaptainFixProject-BRIGHTWAY\\CaptainFixProject-BRIGHTWAY\\executor.py\", line 387, in run_test_file\n    exec(code, exec_globals)\n  File \"<string>\", line 69, in <module>\nAssertionError: Search results are not displayed.\n",
+    "screenshot": "evidence\\FUNC-001\\FUNC-001.png",
+    "console_log": "evidence\\FUNC-001\\console.log",
+    "network_log": "evidence\\FUNC-001\\network.json",
+    "duration": 36.166
+  },
+  {
+    "id": "LOG-001",
+    "status": "Fail",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\CaptainFixProject-BRIGHTWAY\\CaptainFixProject-BRIGHTWAY\\executor.py\", line 387, in run_test_file\n    exec(code, exec_globals)\n  File \"<string>\", line 70, in <module>\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\.venv\\Lib\\site-packages\\selenium\\webdriver\\remote\\webelement.py\", line 119, in click\n    self._execute(Command.CLICK_ELEMENT)\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\.venv\\Lib\\site-packages\\selenium\\webdriver\\remote\\webelement.py\", line 572, in _execute\n    return self._parent.execute(command, params)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\.venv\\Lib\\site-packages\\selenium\\webdriver\\remote\\webdriver.py\", line 458, in execute\n    self.error_handler.check_response(response)\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\.venv\\Lib\\site-packages\\selenium\\webdriver\\remote\\errorhandler.py\", line 232, in check_response\n    raise exception_class(message, screen, stacktrace)\nselenium.common.exceptions.ElementNotInteractableException: Message: element not interactable\n  (Session info: chrome=141.0.7390.55); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception\nStacktrace:\n\tGetHandleVerifier [0x0x9efea3+66515]\n\tGetHandleVerifier [0x0x9efee4+66580]\n\t(No symbol) [0x0x7dda6b]\n\t(No symbol) [0x0x82990d]\n\t(No symbol) [0x0x81e115]\n\t(No symbol) [0x0x84b1cc]\n\t(No symbol) [0x0x81db74]\n\t(No symbol) [0x0x84b384]\n\t(No symbol) [0x0x86cba7]\n\t(No symbol) [0x0x84afc6]\n\t(No symbol) [0x0x81c2ca]\n\t(No symbol) [0x0x81d154]\n\tGetHandleVerifier [0x0xc473d3+2521347]\n\tGetHandleVerifier [0x0xc42353+2500739]\n\tGetHandleVerifier [0x0xa17cf4+229924]\n\tGetHandleVerifier [0x0xa08258+165768]\n\tGetHandleVerifier [0x0xa0ed0d+193085]\n\tGetHandleVerifier [0x0x9f81b8+100072]\n\tGetHandleVerifier [0x0x9f8350+100480]\n\tGetHandleVerifier [0x0x9e260a+11066]\n\tBaseThreadInitThunk [0x0x774ffcc9+25]\n\tRtlGetAppContainerNamedObjectPath [0x0x77d282ae+286]\n\tRtlGetAppContainerNamedObjectPath [0x0x77d2827e+238]\n\n",
+    "screenshot": "evidence\\LOG-001\\LOG-001.png",
+    "console_log": "evidence\\LOG-001\\console.log",
+    "network_log": "evidence\\LOG-001\\network.json",
+    "duration": 34.197
+  },
+  {
+    "id": "VER-001",
+    "status": "Fail",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\CaptainFixProject-BRIGHTWAY\\CaptainFixProject-BRIGHTWAY\\executor.py\", line 387, in run_test_file\n    exec(code, exec_globals)\n  File \"<string>\", line 48, in <module>\nAssertionError: Expected user name 'emilys', but got ''\n",
+    "screenshot": "evidence\\VER-001\\VER-001.png",
+    "console_log": "evidence\\VER-001\\console.log",
+    "network_log": "evidence\\VER-001\\network.json",
+    "duration": 13.749
+  },
+  {
+    "id": "VER-002",
+    "status": "Fail",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\CaptainFixProject-BRIGHTWAY\\CaptainFixProject-BRIGHTWAY\\executor.py\", line 387, in run_test_file\n    exec(code, exec_globals)\n  File \"<string>\", line 56, in <module>\nAssertionError: Expected cart count: 0, but got: \n",
+    "screenshot": "evidence\\VER-002\\VER-002.png",
+    "console_log": "evidence\\VER-002\\console.log",
+    "network_log": "evidence\\VER-002\\network.json",
+    "duration": 16.857
+  },
+  {
+    "id": "EFC-001",
+    "status": "Pass",
+    "error": null,
+    "screenshot": null,
+    "console_log": "evidence\\EFC-001\\console.log",
+    "network_log": "evidence\\EFC-001\\network.json",
+    "duration": 9.787
+  },
+  {
+    "id": "EFC-002",
+    "status": "Fail",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\CaptainFixProject-BRIGHTWAY\\CaptainFixProject-BRIGHTWAY\\executor.py\", line 387, in run_test_file\n    exec(code, exec_globals)\n  File \"<string>\", line 53, in <module>\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\.venv\\Lib\\site-packages\\selenium\\webdriver\\support\\wait.py\", line 138, in until\n    raise TimeoutException(message, screen, stacktrace)\nselenium.common.exceptions.TimeoutException: Message: \n\n",
+    "screenshot": "evidence\\EFC-002\\EFC-002.png",
+    "console_log": "evidence\\EFC-002\\console.log",
+    "network_log": "evidence\\EFC-002\\network.json",
+    "duration": 34.695
+  },
+  {
+    "id": "SUC-001",
+    "status": "Pass",
+    "error": null,
+    "screenshot": null,
+    "console_log": "evidence\\SUC-001\\console.log",
+    "network_log": "evidence\\SUC-001\\network.json",
+    "duration": 32.431
+  },
+  {
+    "id": "SEQ-001",
+    "status": "Fail",
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\CaptainFixProject-BRIGHTWAY\\CaptainFixProject-BRIGHTWAY\\executor.py\", line 387, in run_test_file\n    exec(code, exec_globals)\n  File \"<string>\", line 63, in <module>\n  File \"C:\\Users\\LATITUDE 3470\\PycharmProjects\\python1\\.venv\\Lib\\site-packages\\selenium\\webdriver\\support\\wait.py\", line 138, in until\n    raise TimeoutException(message, screen, stacktrace)\nselenium.common.exceptions.TimeoutException: Message: \n\n",
+    "screenshot": "evidence\\SEQ-001\\SEQ-001.png",
+    "console_log": "evidence\\SEQ-001\\console.log",
+    "network_log": "evidence\\SEQ-001\\network.json",
+    "duration": 55.052
+  }
+]

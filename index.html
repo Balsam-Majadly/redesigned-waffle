@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fix-Shop - Your Online Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="loginPage" class="page active">
+        <div class="login-container">
+            <div class="login-card">
+                <h1>Fix-Shop</h1>
+                <p class="tagline">Welcome to your favorite online store</p>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" placeholder="Enter your username">
+                        <span class="error-message" id="usernameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password">
+                        <span class="error-message" id="passwordError"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                    <a href="forgot-password.html" class="forgot-password">Forgot Password?</a>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Shop Page -->
+    <div id="shopPage" class="page">
+        <header>
+            <nav class="navbar">
+                <div class="nav-content">
+                    <h1 class="logo">Fix-Shop</h1>
+                    <div class="search-container">
+                        <input type="text" id="searchInput" placeholder="Search products...">
+                        <button id="searchBtn" class="btn btn-search">Search</button>
+                    </div>
+                    <div class="nav-actions">
+                        <span class="user-name" id="userName"></span>
+                        <button id="cartBtn" class="btn btn-cart">
+                            Cart <span class="cart-count" id="cartCount">0</span>
+                        </button>
+                        <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <div id="productsContainer">
+                <h2>Our Products</h2>
+                <div class="categories-section">
+                    <label for="categoryFilter">Filter by Category:</label>
+                    <select id="categoryFilter" class="category-select">
+                        <option value="">All Categories</option>
+                    </select>
+                </div>
+                <div id="searchResultsInfo"></div>
+                <div id="productsList" class="products-grid"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Product Details Page -->
+    <div id="productPage" class="page">
+        <header>
+            <nav class="navbar">
+                <div class="nav-content">
+                    <h1 class="logo">Fix-Shop</h1>
+                    <button id="backToShopBtn" class="btn btn-secondary">Back to Shop</button>
+                    <div class="nav-actions">
+                        <span class="user-name" id="userNameProduct"></span>
+                        <button id="cartBtnProduct" class="btn btn-cart">
+                            Cart <span class="cart-count" id="cartCountProduct">0</span>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <div id="productDetails"></div>
+        </main>
+    </div>
+
+    <!-- Cart Page -->
+    <div id="cartPage" class="page">
+        <header>
+            <nav class="navbar">
+                <div class="nav-content">
+                    <h1 class="logo">Fix-Shop</h1>
+                    <button id="backToShopFromCart" class="btn btn-secondary">Continue Shopping</button>
+                    <div class="nav-actions">
+                        <span class="user-name" id="userNameCart"></span>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <div class="cart-container">
+                <h2>Your Cart</h2>
+                <div id="cartItems"></div>
+                <div class="cart-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-row">
+                        <span>Total Items:</span>
+                        <span id="totalItems">0</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total Price:</span>
+                        <span id="totalPrice">$0.00</span>
+                    </div>
+                    <button class="btn btn-primary btn-checkout">Proceed to Checkout</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
